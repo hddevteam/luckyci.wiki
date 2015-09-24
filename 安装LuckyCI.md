@@ -23,7 +23,6 @@
 `InstallUtil.exe C:\LuckyCI\Project\LuckyCIService\bin\Debug\LuckyCIService.exe`  
 `pause`  
 将上述代码保存为.bat文件运行(路径以本地电脑为准),即刻安装Service。  
-  
 `sc delete LuckyCIService`  
 `pause`  
 将上述代码保存为.bat文件运行(需要管理员权限),即刻卸载Service。
